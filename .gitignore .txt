@@ -1,0 +1,11 @@
+# Secret files - never push these
+your-key-file.json
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# CSV outputs
+*.csv
