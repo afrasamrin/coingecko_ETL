@@ -1,5 +1,5 @@
 # Secret files - never push these
-your-key-file.json
+coingecko-tel-56f1c6f40732.json.json
 .env
 
 # Python cache
